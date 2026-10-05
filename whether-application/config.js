@@ -1,0 +1,3 @@
+const CONFIG = {
+    WEATHER_API_KEY: "e685db369dc14ac7bb692231242612"
+};
